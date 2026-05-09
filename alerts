@@ -1,0 +1,2 @@
+If same IP fails login 5 times → trigger alert
+This detects brute force attack
